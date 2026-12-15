@@ -1,8 +1,8 @@
 """Liga/desliga a gravacao da reuniao (tecla da calculadora).
 
 1o toque: abre o OBS escondido na bandeja (se preciso), monta a cena com
-todas as telas conectadas agora, e comeca a gravar (bipe agudo).
-2o toque: para a gravacao (bipe grave) e dispara a transcricao em segundo plano.
+todas as telas conectadas agora, e comeca a gravar em silencio (so aparece o icone na bandeja).
+2o toque: para a gravacao e dispara a transcricao em segundo plano.
 """
 import msvcrt
 import os
@@ -173,7 +173,6 @@ def main():
         r = cl.stop_record()
         video = getattr(r, "output_path", None)
         log.info("gravacao parada: %s (%s)", video, duracao)
-        bipe("fim")
         if video:
             disparar_transcricao(video)
             avisar(f"Gravação encerrada · {duracao}", "Transcrevendo...", tipo="parado",
@@ -183,10 +182,7 @@ def main():
     telas = montar_cena(cl, c)
     cl.start_record()
     log.info("gravando (%d tela(s))", len(telas))
-    bipe("inicio")
-    abrir_bandeja()
-    qtd = "1 tela" if len(telas) == 1 else f"{len(telas)} telas"
-    avisar("Gravando", qtd, tipo="gravando")
+    abrir_bandeja()  # inicio silencioso: so o icone na bandeja
 
 
 if __name__ == "__main__":

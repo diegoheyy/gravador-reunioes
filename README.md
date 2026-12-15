@@ -25,8 +25,8 @@ gravar:
 
 | | O que acontece |
 |---|---|
-| **Aperta a tecla** | Bipe agudo, aviso discreto "Gravando" e uma **bolinha vermelha piscando** ao lado do relógio |
-| **Aperta de novo** | Bipe grave; o vídeo é salvo e a transcrição começa em segundo plano |
+| **Aperta a tecla** | Começa em silêncio: só aparece uma **bolinha vermelha piscando** ao lado do relógio |
+| **Aperta de novo** | A bolinha some, o vídeo é salvo e a transcrição começa em segundo plano (aviso discreto, sem som) |
 | **Pronto** | Aviso "Transcrição pronta"; um clique abre o texto com o horário de cada fala |
 
 ```
@@ -188,7 +188,7 @@ menus Perfil e Coleção de cenas.
 | [`gravar.pyw`](gravar.pyw) | Liga/desliga: abre o OBS se preciso, monta a cena com as telas atuais e grava ou para |
 | [`bandeja.pyw`](bandeja.pyw) | Bolinha vermelha na bandeja com o tempo de gravação e o menu Parar |
 | [`transcrever.py`](transcrever.py) | Converte para mp4 e gera `.txt` e `.srt` (fila, prioridade baixa) |
-| [`comum.py`](comum.py) | Configuração, log, avisos do Windows e bipes |
+| [`comum.py`](comum.py) | Configuração, log, avisos do Windows e bipe de erro |
 | [`instalar.ps1`](instalar.ps1) | Instalação e atualização |
 | [`obs/`](obs) | Modelos do perfil e da coleção de cenas do OBS |
 | [`gerar_icones.py`](gerar_icones.py) | Gera os ícones de `assets/` |
