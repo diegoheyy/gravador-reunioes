@@ -1,0 +1,13 @@
+{
+  "pasta_gravacoes": "%USERPROFILE%\\Videos\\Reunioes",
+  "obs_exe": "C:\\Program Files\\obs-studio\\bin\\64bit\\obs64.exe",
+  "obs_perfil": "Reunioes",
+  "obs_colecao": "Reunioes",
+  "obs_cena": "Gravacao",
+  "fps": 15,
+  "largura_max_video": 3840,
+  "altura_max_video": 2160,
+  "modelo_whisper": "turbo",
+  "idioma": "pt",
+  "apagar_mkv_depois_de_converter": true
+}

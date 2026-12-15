@@ -1,0 +1,5 @@
+faster-whisper==1.2.1
+obsws-python==1.8.1
+pillow==13.0.0
+pystray==0.19.5
+win11toast==0.36.3

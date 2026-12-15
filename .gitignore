@@ -1,0 +1,11 @@
+# ambiente e modelos (o instalar.ps1 recria)
+.venv/
+modelos/
+__pycache__/
+*.pyc
+
+# coisas da maquina
+*.lnk
+*.lock
+gravador.log
+*.tmp.wav
